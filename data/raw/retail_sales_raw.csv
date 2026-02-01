@@ -1,0 +1,5 @@
+order_id,order_date,product_name,category,quantity,price,region
+101,2024-01-01,Phone,Electronics,2,15000,North
+102,2024-01-02,Laptop,Electronics,1,55000,West
+103,2024-01-02,Chair,Furniture,3,2500,South
+104,2024-01-03,Table,Furniture,,4500,East
